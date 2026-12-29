@@ -1,6 +1,6 @@
 # Valentas Juškevičius
 
-**Senior Full-Stack Developer · .NET and Angular · Lithuania**
+**Senior Full-Stack Developer and AI Engineer · .NET and Angular · Lithuania**
 
 I’ve spent more than 10 years building and maintaining business applications, from C# and ASP.NET Core APIs and SQL Server query optimisation to Angular and TypeScript user interfaces.
 
